@@ -1,5 +1,9 @@
 const form = document.getElementById('contact-form');
 const statusEl = document.getElementById('form-status');
+  const formLoadedAt = form.querySelector('[name="formLoadedAt"]');
+if (formLoadedAt) {
+  formLoadedAt.value = Date.now().toString();
+}
 
 form.addEventListener('submit', async (event) => {
   event.preventDefault();
@@ -23,9 +27,15 @@ form.addEventListener('submit', async (event) => {
       throw new Error(result.error || 'Something went wrong.');
     }
 
-    form.reset();
-    statusEl.textContent = "Thanks, we'll be in touch within one business day.";
-    statusEl.classList.add('form-status--success');
+form.reset();
+
+if (formLoadedAt) {
+  formLoadedAt.value = Date.now().toString();
+}
+
+statusEl.textContent = "Thanks, we'll be in touch within one business day.";
+statusEl.classList.add('form-status--success');
+
   } catch (error) {
     statusEl.textContent = error.message || 'Something went wrong. Please email hello@calicomedia.co instead.';
     statusEl.classList.add('form-status--error');
@@ -33,3 +43,6 @@ form.addEventListener('submit', async (event) => {
     button.disabled = false;
   }
 });
+
+
+

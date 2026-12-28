@@ -8,15 +8,7 @@
       name="description"
       content="Calico helps local businesses grow their customer base with specific, measurable, realistic goals and a rapid growth plan you can run every week."
     />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap"
-      rel="stylesheet"
-    />
     <link rel="stylesheet" href="css/styles.css" />
-    <script src="menu.js" defer></script>
-
   </head>
   <body>
     <header class="site-header site-header--home">
@@ -33,52 +25,7 @@
             <li><a href="contact.html">Contact</a></li>
             <li><a class="btn" href="contact.html">Book a demo</a></li>
           </ul>
-          <button class="btn__menu" onclick="openMenu()">
-            <svg
-              xmlns="http://www.w3.org/2000/svg"
-              width="24"
-              height="24"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="2"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-              class="btn__menu--svg"
-            >
-              <line x1="3" y1="12" x2="21" y2="12"></line>
-              <line x1="3" y1="6" x2="21" y2="6"></line>
-              <line x1="3" y1="18" x2="21" y2="18"></line>
-            </svg>
-          </button>
         </nav>
-      </div>
-      <div class="modal">
-        <button class="btn__menu btn__menu--close" onclick="closeMenu()">
-          <svg
-            xmlns="http://www.w3.org/2000/svg"
-            width="24"
-            height="24"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="2"
-            stroke-linecap="round"
-            stroke-linejoin="round"
-            class="light___StyledCloseIcon-lj69nl-14 fASujC"
-          >
-            <line x1="18" y1="6" x2="6" y2="18"></line>
-            <line x1="6" y1="6" x2="18" y2="18"></line>
-          </svg>
-        </button>
-        <div class="modal__links">
-          <a class="modal__link" href="#playbook">Growth playbook</a>
-          <a class="modal__link" href="features.html">Features</a>
-          <a class="modal__link" href="pricing.html">Pricing</a>
-          <a class="modal__link" href="about.html">About</a>
-          <a class="modal__link" href="contact.html">Contact</a>
-          <a class="modal__link modal__link--primary" href="contact.html">Book a demo</a>
-        </div>
       </div>
     </header>
 
@@ -103,10 +50,16 @@
           </div>
           <div class="hero-media">
             <img
-              class="hero-image"
-              src="images/hero-weekly-plan.jpg"
-              alt="A business owner at her desk with a laptop and an open planner"
-            />
+                class="hero-image" src="images/hero-weekly-plan-960.jpg"
+                srcset="
+                  images/hero-weekly-plan-480.jpg   480w,
+                  images/hero-weekly-plan-960.jpg   960w,
+                  images/hero-weekly-plan-1600.jpg  1600w
+                "
+                sizes="(max-width: 600px) 100vw, 50vw"
+                alt="A business owner at her desk with a laptop and an open planner"
+                loading="eager"
+              />
           </div>
         </div>
       </section>
@@ -135,8 +88,15 @@
           <div class="feature-row">
             <div class="feature-media">
               <img
-                src="images/feature-goal-builder.jpg"
+                src="images/feature-goal-builder-960.jpg"
+                srcset="
+                  images/feature-goal-builder-480.jpg   480w,
+                  images/feature-goal-builder-960.jpg   960w,
+                  images/feature-goal-builder-1600.jpg  1600w
+                "
+                sizes="(max-width: 600px) 100vw, 50vw"
                 alt="Growth charts on a laptop and phone beside a cup of tea"
+                loading="lazy"
               />
             </div>
             <div>
@@ -154,8 +114,15 @@
           <div class="feature-row feature-row--reverse">
             <div class="feature-media">
               <img
-                src="images/feature-growth-plan.jpg"
+                src="images/feature-growth-plan-960.jpg"
+                srcset="
+                  images/feature-growth-plan-480.jpg   480w,
+                  images/feature-growth-plan-960.jpg   960w,
+                  images/feature-growth-plan-1600.jpg  1600w
+                "
+                sizes="(max-width: 600px) 100vw, 50vw"
                 alt="An open planner showing the weeks ahead"
+                loading="lazy"
               />
             </div>
             <div>
@@ -172,8 +139,15 @@
           <div class="feature-row">
             <div class="feature-media">
               <img
-                src="images/feature-monday-checkin.jpg"
+                src="images/feature-monday-checkin-960.jpg"
+                srcset="
+                  images/feature-monday-checkin-480.jpg   480w,
+                  images/feature-monday-checkin-960.jpg   960w,
+                  images/feature-monday-checkin-1600.jpg  1600w
+                "
+                sizes="(max-width: 600px) 100vw, 50vw"
                 alt="Checking a phone over coffee on a Monday morning"
+                loading="lazy"
               />
             </div>
             <div>
@@ -203,8 +177,15 @@
           <div class="playbook-grid">
             <article class="card">
               <img
-                src="images/playbook-reviews.jpg"
+                src="images/playbook-reviews-960.jpg"
+                srcset="
+                  images/playbook-reviews-480.jpg   480w,
+                  images/playbook-reviews-960.jpg   960w,
+                  images/playbook-reviews-1600.jpg  1600w
+                "
+                sizes="(max-width: 600px) 100vw, 50vw"
                 alt="A customer typing a review on their phone"
+                loading="lazy"
               />
               <div class="card-body">
                 <span class="card-tag">Reviews</span>
@@ -217,8 +198,15 @@
             </article>
             <article class="card">
               <img
-                src="images/playbook-referrals.jpg"
+                src="images/playbook-referrals-960.jpg"
+                srcset="
+                  images/playbook-referrals-480.jpg   480w,
+                  images/playbook-referrals-960.jpg   960w,
+                  images/playbook-referrals-1600.jpg  1600w
+                "
+                sizes="(max-width: 600px) 100vw, 50vw"
                 alt="A group class stretching together in a yoga studio"
+                loading="lazy"
               />
               <div class="card-body">
                 <span class="card-tag">Referrals</span>
@@ -231,8 +219,15 @@
             </article>
             <article class="card">
               <img
-                src="images/playbook-rebooking.jpg"
+                src="images/playbook-rebooking-960.jpg"
+                srcset="
+                  images/playbook-rebooking-480.jpg   480w,
+                  images/playbook-rebooking-960.jpg   960w,
+                  images/playbook-rebooking-1600.jpg  1600w
+                "
+                sizes="(max-width: 600px) 100vw, 50vw"
                 alt="A customer at the front desk booking her next visit"
+                loading="lazy"
               />
               <div class="card-body">
                 <span class="card-tag">Retention</span>
@@ -251,9 +246,16 @@
         <div class="container">
           <div class="cta-band">
             <img
-              src="images/team-workshop.jpg"
-              alt="The Calico Media team planning around a whiteboard"
-            />
+                src="images/team-workshop-960.jpg"
+                srcset="
+                  images/team-workshop-480.jpg   480w,
+                  images/team-workshop-960.jpg   960w,
+                  images/team-workshop-1600.jpg  1600w
+                "
+                sizes="(max-width: 600px) 100vw, 100vw"
+                alt="The Calico Media team planning around a whiteboard"
+                loading="lazy"
+              />
             <div class="cta-body">
               <h2>Set your first goal with us. It takes 45 minutes.</h2>
               <a class="btn" href="contact.html">Book a demo</a>
